@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+    font-family:Arial, Helvetica, sans-serif
+    
+
+}
+
+/* .main{
+    background-image: url(https://static.vecteezy.com/system/resources/previews/013/576/498/non_2x/concentrated-at-work-group-of-young-beautiful-people-using-computers-and-communicating-while-working-in-office-together-photo.jpg);
+} */
+
+
+.image-container {
+  position: relative;
+  width: 100%;
+  /* max-width: 1200px; */
+}
+
+.image-container img {
+  width: 100%;
+  display: block;
+  height: 500px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height:500px;
+  background-color:rgba(0, 51, 153, 0.5);
+  
+}
+
+.text h1{
+  position: absolute;
+  top: 50%; left: 20%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+}
+.text p{
+  position: absolute;
+  top: 50%; left: 20%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size:large;
+  /* font-weight: bold; */
+  margin-top: 60px;
+  margin-left: 10px;
+
+}
+
+
+.navbar{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    height: 120px;
+    padding: 5px;
+    justify-content: space-between;
+    /* margin: 30px; */
+    position: sticky;
+    top:0;
+    cursor: pointer;
+
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 5px;
+    margin: 10px;
+    /* margin-right: 40px; */
+}
+
+ul li a{
+    /* font-weight: bolder; */
+    text-decoration: none;
+    color: rgb(6, 3, 52);
+}
+
+ul li a:hover{
+    color:rgb(93, 25, 156);
+}
+.navbar ul button{
+    /* background-color: rgb(137, 74, 197); */
+    background: linear-gradient(to bottom,rgb(178, 102, 255),rgb(163, 0, 204));
+    border-radius: 10%;
+    padding: 10px;
+    color: white;
+}
+.img1{
+    width: 100%;
+    height: 600px;
+}
+
+.form-control::placeholder{
+    color:rgb(93, 25, 156);
+}
+h6{
+    margin: 10px;
+    /* padding-left: 10px; */
+    cursor: pointer;
+    color: rgb(6, 3, 52);
+    text-align: justify;
+    font-size: large;
+    
+}
+.col1 p span{
+    margin-left: 60px;
+}
+h6:hover{
+    text-decoration: underline;
+}
+.row1{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+    
+}
+
+.col1{
+    height: 550px;
+    width: 400px;
+    /* border: 2px inset brown; */
+    margin: 5px;
+    padding: 10px;
+    border: 1px solid rgb(221, 214, 214);
+    border-radius: 10px;
+    overflow: hidden;
+      position: relative;
+      transition: transform 0.3s ease;
+
+
+}
+
+/* Shining effect */
+    .col1::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -75%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(
+        120deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.4) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: skewX(-25deg);
+    }
+
+    .col1:hover::before {
+      animation: shine 0.8s ease-out;
+    }
+
+    @keyframes shine {
+      0% {
+        left: -75%;
+      }
+      100% {
+        left: 125%;
+      }
+    }
+    
+.col1:hover{
+    box-shadow: 5px 5px 5px #b5b5b5;
+}
+
+
+.col1 img{
+    width: 350px;
+    height: 200px;
+    border-radius: 10px;
+    margin: 15px;
+
+}
+.col1 p{
+    text-align: justify;
+}
+footer{
+    
+    margin-top: 50px;
+    background: linear-gradient(to bottom,rgb(3, 28, 79),rgb(13, 36, 111));
+    width: 100%;
+}
+.col-3 p:hover{
+    color: rgb(121, 41, 152);
+    text-decoration: underline;
+}
+
+
+#backToTop{
+    width: 40px;
+    height: 40px;
+    margin-left: 95%;
+    color: white;
+    background-color: rgb(121, 41, 152);
+    font-size: 24px;
+    border-radius: 10px;
+    cursor: pointer;
+
+   
+}
